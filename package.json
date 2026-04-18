@@ -1,0 +1,13 @@
+{
+  "name": "customer-intake-pro",
+  "version": "1.0.0",
+  "description": "Simple local customer intake tracker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

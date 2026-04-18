@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customer Intake Pro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <main class="shell">
+      <header class="hero">
+        <p class="kicker">Local Job Tracking</p>
+        <h1>Customer Intake Pro</h1>
+        <p class="subtitle">Capture drop-offs fast, track status clearly, and search anything instantly.</p>
+      </header>
+
+      <section class="panel form-panel">
+        <h2>Add New Job</h2>
+        <form id="intakeForm" class="grid">
+          <label>
+            Customer Name
+            <input type="text" name="name" placeholder="Jane Smith" required />
+          </label>
+
+          <label>
+            Phone Number
+            <input type="tel" name="phone" placeholder="(555) 555-5555" required />
+          </label>
+
+          <label>
+            Email Address
+            <input type="email" name="email" placeholder="jane@example.com" required />
+          </label>
+
+          <label>
+            Dropped-Off Item
+            <input type="text" name="droppedOffItem" placeholder="Laptop, watch, shoes..." required />
+          </label>
+
+          <label class="span-2">
+            Job Description
+            <textarea name="jobDescription" placeholder="Describe requested work" required></textarea>
+          </label>
+
+          <label>
+            Invoice Number (Optional)
+            <input type="text" name="invoiceNumber" placeholder="INV-1002" />
+          </label>
+
+          <label class="checkbox-label">
+            <input type="checkbox" name="labelled" />
+            <span>Item has been labelled</span>
+          </label>
+
+          <div class="actions span-2">
+            <button type="submit">Save Job</button>
+            <p id="formMessage" aria-live="polite"></p>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel list-panel">
+        <div class="list-header">
+          <h2>Jobs</h2>
+          <label class="search-wrap">
+            <span>Search</span>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Search by name, phone, email, item, invoice, status..."
+            />
+          </label>
+        </div>
+
+        <div id="jobsContainer" class="jobs"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
